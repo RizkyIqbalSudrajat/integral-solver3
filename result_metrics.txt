@@ -1,0 +1,4 @@
+Akurasi: 0.91
+F1 Score: 0.92
+Total Data Test: 140
+Metode: Data Augmentation (Synonym Replacement)

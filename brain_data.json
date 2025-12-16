@@ -1,0 +1,282 @@
+{
+    "Tentukan luas daerah yang dibatasi oleh kurva y = x^2 dan garis y = 4": [
+        "y = x^2",
+        "y = 4"
+    ],
+    "Hitung luas area antara parabola y = x^2 - 2x dan garis lurus y = 2x": [
+        "y = x^2 - 2*x",
+        "y = 2*x"
+    ],
+    "Pak Budi memiliki taman yang dibatasi oleh fungsi kuadrat y = 6x - x^2 dan sumbu x (y=0)": [
+        "y = 6*x - x^2",
+        "y = 0"
+    ],
+    "Sebuah logo perusahaan dibentuk dari perpotongan kurva y = x^2 dan y = 2x + 3": [
+        "y = x^2",
+        "y = 2*x + 3"
+    ],
+    "Carilah luas daerah yang terjepit di antara kurva y = x^3 dan garis y = x di kuadran pertama": [
+        "y = x^3",
+        "y = x"
+    ],
+    "saya mau hitung luas lahan yang bentuknya melengkung y = x^2 - 4 dengan garis y = -x + 2": [
+        "y = x^2 - 4",
+        "y = -x + 2"
+    ],
+    "tentukan luas daerah yang dibatasi kurva y = x^2 - 6x + 10 dengan garis 4x - 2y - 4 = 0": [
+        "y = x^2 - 6*x + 10",
+        "4*x - 2*y - 4 = 0"
+    ],
+    "Berapa luas area yang dibatasi oleh y = x^2 dan y = x + 6": [
+        "y = x^2",
+        "y = x + 6"
+    ],
+    "hitung integral luas antara fungsi y = x^2 dan y = 9": [
+        "y = x^2",
+        "y = 9"
+    ],
+    "cari luas daerah arsir kurva y=x^2 sama garis y=x": [
+        "y = x^2",
+        "y = x"
+    ],
+    "tolong hitungin luas daerah y = x pangkat 2 dan y = 2x": [
+        "y = x^2",
+        "y = 2*x"
+    ],
+    "area between y = x^2 and y = 1": [
+        "y = x^2",
+        "y = 1"
+    ],
+    "Calculate the area bounded by the curve y = x^2 - 4 and the line y = 0": [
+        "y = x^2 - 4",
+        "y = 0"
+    ],
+    "Luas daerah yang dibatasi parabola y = 4 - x^2 dan sumbu X": [
+        "y = 4 - x^2",
+        "y = 0"
+    ],
+    "Sebuah jembatan memiliki lengkungan y = 10 - x^2 dan jalan raya di bawahnya y = 1": [
+        "y = 10 - x^2",
+        "y = 1"
+    ],
+    "desain kaca jendela dibatasi kurva y = x^2 dan garis y = 2x + 8": [
+        "y = x^2",
+        "y = 2*x + 8"
+    ],
+    "tentukan integral tentu dari luas daerah antara y = x^2 + 1 dan y = x + 3": [
+        "y = x^2 + 1",
+        "y = x + 3"
+    ],
+    "berapa besar wilayah antara kurva y = x^2 dan garis mendatar y = 25": [
+        "y = x^2",
+        "y = 25"
+    ],
+    "Find the area of the region enclosed by y = x^2 and y = x + 2": [
+        "y = x^2",
+        "y = x + 2"
+    ],
+    "luas daerah irisan y = x^3 dan y = x": [
+        "y = x^3",
+        "y = x"
+    ],
+    "sebidang tanah dibatasi oleh sungai y = x^2 dan pagar lurus y = 2x + 3": [
+        "y = x^2",
+        "y = 2*x + 3"
+    ],
+    "hitung luas daerah y = x^2 - 5x + 6 dan sumbu x": [
+        "y = x^2 - 5*x + 6",
+        "y = 0"
+    ],
+    "tentukan luas daerah di kuadran I yang dibatasi y = 4x - x^2 dan y = 0": [
+        "y = 4*x - x^2",
+        "y = 0"
+    ],
+    "luas daerah antara dua kurva y = x^2 dan y = x^3": [
+        "y = x^2",
+        "y = x^3"
+    ],
+    "cari luas y = x^2 + 2 dan y = 6": [
+        "y = x^2 + 2",
+        "y = 6"
+    ],
+    "area of region bounded by y = x^2 and y = 4x - 3": [
+        "y = x^2",
+        "y = 4*x - 3"
+    ],
+    "integral area y = x^2 vs y = x + 6": [
+        "y = x^2",
+        "y = x + 6"
+    ],
+    "hitung luas bidang datar yang dibatasi y = x^2 - 4x + 3 dan y = x - 1": [
+        "y = x^2 - 4*x + 3",
+        "y = x - 1"
+    ],
+    "sebuah motif batik terbentuk dari area antara y = x^2 dan y = 8 - x^2": [
+        "y = x^2",
+        "y = 8 - x^2"
+    ],
+    "luas antara parabola y = x^2 dan garis y = 2x": [
+        "y = x^2",
+        "y = 2*x"
+    ],
+    "find area enclosed by y = x^2 and y = 2x + 8": [
+        "y = x^2",
+        "y = 2*x + 8"
+    ],
+    "hitung integral y = x^2 batas y = 4": [
+        "y = x^2",
+        "y = 4"
+    ],
+    "berapa luas y=x^2 dan y=x": [
+        "y = x^2",
+        "y = x"
+    ],
+    "tentukan luas daerah yang diarsir y = 3x - x^2 dan y = x": [
+        "y = 3*x - x^2",
+        "y = x"
+    ],
+    "luas daerah kurva y = x^2 - 2 dan y = 2": [
+        "y = x^2 - 2",
+        "y = 2"
+    ],
+    "area kurva y = x^2 garis y = 1": [
+        "y = x^2",
+        "y = 1"
+    ],
+    "hitunglah luas daerah y = 2x^2 dan y = 4x": [
+        "y = 2*x^2",
+        "y = 4*x"
+    ],
+    "kurva y = x^2 + 2x + 1 dan garis y = 1": [
+        "y = x^2 + 2*x + 1",
+        "y = 1"
+    ],
+    "daerah yang dibatasi oleh y = x^2 dan y = 5x - 6": [
+        "y = x^2",
+        "y = 5*x - 6"
+    ],
+    "tentukan luas y = x^2 dan y = -x^2 + 2": [
+        "y = x^2",
+        "y = -x^2 + 2"
+    ],
+    "hitung luas irisan parabola y = x^2 dan y = x + 12": [
+        "y = x^2",
+        "y = x + 12"
+    ],
+    "soal integral luas daerah y = x^2 - 3x dan y = x": [
+        "y = x^2 - 3*x",
+        "y = x"
+    ],
+    "y = x^2 dan y = 3": [
+        "y = x^2",
+        "y = 3"
+    ],
+    "cari luas area y = x^3 dan y = 4x": [
+        "y = x^3",
+        "y = 4*x"
+    ],
+    "bangun datar dibatasi y = x^2 dan y = 9": [
+        "y = x^2",
+        "y = 9"
+    ],
+    "luas wilayah y = x^2 - 1 dan y = 3": [
+        "y = x^2 - 1",
+        "y = 3"
+    ],
+    "hitung luas y = 2 - x^2 dan y = -x": [
+        "y = 2 - x^2",
+        "y = -x"
+    ],
+    "parabola y = x^2 dan garis lurus y = 2x + 3": [
+        "y = x^2",
+        "y = 2*x + 3"
+    ],
+    "tentukan luas daerah y = x^2 dan y = 16": [
+        "y = x^2",
+        "y = 16"
+    ],
+    "luas antara kurva y = x^2 + 4x dan sumbu x": [
+        "y = x^2 + 4*x",
+        "y = 0"
+    ],
+    "hitung y = x^2 dan y = 5": [
+        "y = x^2",
+        "y = 5"
+    ],
+    "area y = 4x - x^2 dan y = x": [
+        "y = 4*x - x^2",
+        "y = x"
+    ],
+    "luas y = x^2 + 3 dan y = 7": [
+        "y = x^2 + 3",
+        "y = 7"
+    ],
+    "soal cerita luas tanah dibatasi kurva y=x^2 dan y=100": [
+        "y = x^2",
+        "y = 100"
+    ],
+    "hitung luas potongan parabola y=x^2 dan garis miring y=x+2": [
+        "y = x^2",
+        "y = x+2"
+    ],
+    "luas daerah y = x^2 - x - 2 dan sumbu x": [
+        "y = x^2 - x - 2",
+        "y = 0"
+    ],
+    "tentukan luas daerah y = x^2 - 4 dan y = 0": [
+        "y = x^2 - 4",
+        "y = 0"
+    ],
+    "berapa luas y = x^2 dan y = x + 20": [
+        "y = x^2",
+        "y = x + 20"
+    ],
+    "luas y = 2x^2 dan y = 18": [
+        "y = 2*x^2",
+        "y = 18"
+    ],
+    "kurva y = x^2 dan garis y = 2x + 15": [
+        "y = x^2",
+        "y = 2*x + 15"
+    ],
+    "tentukan luas daerah yang dibatasi oleh kurva y = x^3 dan sumbu x pada interval x=0 sampai x=2": [
+        "y = x^3",
+        "y = 0"
+    ],
+    "hitung luas daerah yang dibatasi oleh kurva y = x^2 - 2x - 8 dan sumbu x": [
+        "y = x^2 - 2*x - 8",
+        "y = 0"
+    ],
+    "sebuah plat besi dipotong mengikuti pola y = x^2 + 2 dan y = 11": [
+        "y = x^2 + 2",
+        "y = 11"
+    ],
+    "area bounded by y = 4 - x^2 and y = -5": [
+        "y = 4 - x^2",
+        "y = -5"
+    ],
+    "hitung integral luas area y = x^2 + 2x dan y = -x^2 + 4": [
+        "y = x^2 + 2*x",
+        "y = -x^2 + 4"
+    ],
+    "carilah luas daerah antara y = x^2 - 9 dan sumbu x": [
+        "y = x^2 - 9",
+        "y = 0"
+    ],
+    "luas irisan antara kurva y = x^2 dan garis y = 4x": [
+        "y = x^2",
+        "y = 4*x"
+    ],
+    "sebuah area parkir dibatasi fungsi y = 12 - x^2 dan garis y = 3": [
+        "y = 12 - x^2",
+        "y = 3"
+    ],
+    "tentukan luas daerah y = x^2 + 4x + 4 dan y = 4": [
+        "y = x^2 + 4*x + 4",
+        "y = 4"
+    ],
+    "area between curve y = x^2 - 1 and line y = x + 1": [
+        "y = x^2 - 1",
+        "y = x + 1"
+    ]
+}
